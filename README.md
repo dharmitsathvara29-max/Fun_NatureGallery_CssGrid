@@ -1,2 +1,3 @@
 # Fun_NatureGallery_CssGrid
-<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/b50b51be-4ea0-4983-aaf2-d10a1fede937" />
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/40f4e8b0-0066-4f25-a307-28045ae259f2" />
+
